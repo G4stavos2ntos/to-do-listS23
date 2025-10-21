@@ -1,0 +1,20 @@
+# Ambiente virtual
+venv/
+
+# Cache do Python
+__pycache__/
+
+# Banco de dados SQLite
+*.sqlite3
+
+# Arquivos compilados
+*.pyc
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos temporários do sistema
+*.log
+*.pot
+*.py[cod]
+*$py.class
